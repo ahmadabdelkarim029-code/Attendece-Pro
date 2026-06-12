@@ -1,0 +1,6 @@
+{
+  "name": "حضور الطلاب",
+  "description": "تطبيق للمعلمين لتسجيل حضور وغياب الطلاب محليًا وبسهولة تامة وبدون إنترنت عن طريق مسح رمز الاستجابة السريعة QR Code الخاص بكل طالب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
